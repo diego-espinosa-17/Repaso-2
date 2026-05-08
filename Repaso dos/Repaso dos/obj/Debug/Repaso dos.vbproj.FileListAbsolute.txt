@@ -1,0 +1,12 @@
+C:\Diego Zuñiga 24612\Repaso dos\Repaso dos\bin\Debug\Repaso dos.exe.config
+C:\Diego Zuñiga 24612\Repaso dos\Repaso dos\bin\Debug\Repaso dos.exe
+C:\Diego Zuñiga 24612\Repaso dos\Repaso dos\bin\Debug\Repaso dos.pdb
+C:\Diego Zuñiga 24612\Repaso dos\Repaso dos\bin\Debug\Repaso dos.xml
+C:\Diego Zuñiga 24612\Repaso dos\Repaso dos\obj\Debug\Repaso dos.vbprojAssemblyReference.cache
+C:\Diego Zuñiga 24612\Repaso dos\Repaso dos\obj\Debug\Repaso_dos.Form1.resources
+C:\Diego Zuñiga 24612\Repaso dos\Repaso dos\obj\Debug\Repaso_dos.Resources.resources
+C:\Diego Zuñiga 24612\Repaso dos\Repaso dos\obj\Debug\Repaso dos.vbproj.GenerateResource.cache
+C:\Diego Zuñiga 24612\Repaso dos\Repaso dos\obj\Debug\Repaso dos.vbproj.CoreCompileInputs.cache
+C:\Diego Zuñiga 24612\Repaso dos\Repaso dos\obj\Debug\Repaso dos.exe
+C:\Diego Zuñiga 24612\Repaso dos\Repaso dos\obj\Debug\Repaso dos.xml
+C:\Diego Zuñiga 24612\Repaso dos\Repaso dos\obj\Debug\Repaso dos.pdb
